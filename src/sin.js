@@ -24,6 +24,12 @@ export function sinOut(t) {
   return Math.sin(t * halfPi);
 }
 
+/**
+ * @param {number} t
+ * @returns {number}
+ * @requires 0 <= t && t <= 1
+ * @ensures t !== 0 || result === 0
+ */
 export function sinInOut(t) {
   return (1 - Math.cos(pi * t)) / 2;
 }
