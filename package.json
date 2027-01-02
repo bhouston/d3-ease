@@ -41,7 +41,7 @@
     "eslint": "^10.14.0",
     "globals": "^17.14.0",
     "rollup": "^4.67.4",
-    "verifyscript": "0.0.24",
+    "verifyscript": "0.0.26",
     "vitest": "^5.1.0"
   },
   "scripts": {
