@@ -1,0 +1,5 @@
+minimumReleaseAgeExclude:
+  - verifyscript
+  - '@verifyscript/*'
+  - '@clidoc/*'
+  - yargs-file-commands

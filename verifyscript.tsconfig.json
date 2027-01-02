@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "ES2022",
+    "noEmit": true,
+    "moduleResolution": "bundler",
+    "module": "ESNext",
+    "allowJs": true,
+    "checkJs": true
+  },
+  "files": [
+    "src/quad.js",
+    "src/cubic.js",
+    "src/circle.js",
+    "src/sin.js",
+    "src/bounce.js",
+    "src/exp.js",
+    "src/math.js",
+    "src/linear.js",
+    "src/poly.js",
+    "src/back.js"
+  ]
+}
